@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+
 import {
   MapContainer,
   TileLayer,
@@ -9,12 +10,19 @@ import {
 } from "react-leaflet";
 
 import L from "leaflet";
-import { MapPin, Layers, Info, Navigation, X } from "lucide-react";
+
+import {
+  MapPin,
+  Layers,
+  Info,
+  Navigation,
+  X,
+} from "lucide-react";
 
 import "leaflet/dist/leaflet.css";
 import "./GISMap.css";
 
-// Automatically zoom the map to Himachal Pradesh boundaries
+// Automatically zoom to Himachal Pradesh
 function FitDistricts({ data }) {
   const map = useMap();
 
@@ -53,14 +61,17 @@ export default function GISMap() {
 
         if (!response.ok) {
           throw new Error(
-            `Could not load district data: HTTP ${response.status}`
+            `District data loading failed: HTTP ${response.status}`
           );
         }
 
         const data = await response.json();
 
-        if (!data.features || !Array.isArray(data.features)) {
-          throw new Error("Invalid GeoJSON format.");
+        if (
+          data.type !== "FeatureCollection" ||
+          !Array.isArray(data.features)
+        ) {
+          throw new Error("Invalid GeoJSON FeatureCollection.");
         }
 
         if (!cancelled) {
@@ -85,7 +96,6 @@ export default function GISMap() {
   // District polygon styling
   const districtStyle = (feature) => {
     const name = feature.properties?.dtname;
-
     const selected = selectedDistrict === name;
 
     return {
@@ -97,17 +107,19 @@ export default function GISMap() {
     };
   };
 
-  // Attach district interactions and hover labels
+  // District names and interactions
   const onEachDistrict = (feature, layer) => {
     const name =
       feature.properties?.dtname ||
       feature.properties?.DISTRICT ||
       "Unknown District";
 
+    // Permanent district name
     layer.bindTooltip(name, {
-      sticky: true,
-      direction: "auto",
-      className: "district-tooltip",
+      permanent: true,
+      direction: "center",
+      className: "district-name-label",
+      opacity: 1,
     });
 
     layer.on({
@@ -135,6 +147,8 @@ export default function GISMap() {
 
   return (
     <div className="gis-page">
+
+      {/* Page heading */}
       <div className="gis-heading">
         <div>
           <span className="gis-eyebrow">
@@ -155,7 +169,9 @@ export default function GISMap() {
         </div>
       </div>
 
+      {/* Statistics */}
       <div className="gis-info-grid">
+
         <div className="gis-info-card">
           <MapPin />
           <div>
@@ -179,9 +195,12 @@ export default function GISMap() {
             <span>Hospital locations</span>
           </div>
         </div>
+
       </div>
 
+      {/* Map panel */}
       <div className="map-panel">
+
         <div className="map-panel-heading">
           <div>
             <h3>Himachal Pradesh — Geographic View</h3>
@@ -197,11 +216,13 @@ export default function GISMap() {
               ? "Loading districts..."
               : error
                 ? "District data error"
-                : "12 districts available"}
+                : `${districtCount} districts available`}
           </span>
         </div>
 
+        {/* Map */}
         <div className="map-wrapper">
+
           <MapContainer
             center={[31.8, 77.2]}
             zoom={7}
@@ -211,6 +232,7 @@ export default function GISMap() {
             zoomControl={false}
             className="hp-map"
           >
+
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
@@ -221,7 +243,6 @@ export default function GISMap() {
             {districtData && (
               <>
                 <GeoJSON
-                  key={selectedDistrict || "all-districts"}
                   data={districtData}
                   style={districtStyle}
                   onEachFeature={onEachDistrict}
@@ -230,18 +251,23 @@ export default function GISMap() {
                 <FitDistricts data={districtData} />
               </>
             )}
+
           </MapContainer>
 
+          {/* Map location label */}
           <div className="map-overlay-label">
             <MapPin size={15} />
             Himachal Pradesh
           </div>
 
+          {/* Selected district details */}
           {selectedDistrict && (
             <div className="district-popup">
+
               <button
                 className="district-close"
                 onClick={() => setSelectedDistrict(null)}
+                aria-label="Close district information"
               >
                 <X size={17} />
               </button>
@@ -254,26 +280,42 @@ export default function GISMap() {
 
               <p>Himachal Pradesh, India</p>
 
-              <small>
-                Hospital and ambulance data integration is pending.
-              </small>
+              <div className="district-detail">
+                <strong>Geographic information</strong>
+                <small>
+                  District boundary loaded successfully.
+                </small>
+              </div>
+
+              <div className="district-detail">
+                <strong>Hospitals and ambulances</strong>
+                <small>
+                  Verified location data integration pending.
+                </small>
+              </div>
+
             </div>
           )}
 
+          {/* Loading message */}
           {loading && (
             <div className="map-message">
               Loading Himachal Pradesh districts...
             </div>
           )}
 
+          {/* Error message */}
           {error && (
             <div className="map-message map-error">
               {error}
             </div>
           )}
+
         </div>
 
+        {/* Map legend */}
         <div className="map-legend">
+
           <span>
             <i className="legend-blue" />
             District boundaries
@@ -288,9 +330,12 @@ export default function GISMap() {
             <i className="legend-orange" />
             Accident points — pending data
           </span>
+
         </div>
+
       </div>
 
+      {/* Information note */}
       <div className="gis-note">
         <Info size={18} />
 
@@ -301,11 +346,12 @@ export default function GISMap() {
             {loading
               ? "Loading district boundaries."
               : error
-                ? "District data could not be loaded. Check the GeoJSON file path."
+                ? "District data could not be loaded. Check the GeoJSON file."
                 : `${districtCount} district polygons loaded successfully. Hospital, ambulance and accident markers will be added after verified geographic datasets are integrated.`}
           </p>
         </div>
       </div>
+
     </div>
   );
 }

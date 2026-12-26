@@ -1,4 +1,8 @@
 
+/* =================================
+   GIS PAGE
+================================= */
+
 .gis-page {
   padding: 30px 38px;
   max-width: 1600px;
@@ -44,6 +48,10 @@
   font-size: 11px;
 }
 
+/* =================================
+   INFORMATION CARDS
+================================= */
+
 .gis-info-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -82,6 +90,10 @@
   color: #8793a5;
   font-size: 10px;
 }
+
+/* =================================
+   MAP PANEL
+================================= */
 
 .map-panel {
   overflow: hidden;
@@ -124,6 +136,10 @@
   background: #20b887;
 }
 
+/* =================================
+   MAP CONTAINER
+================================= */
+
 .map-wrapper {
   position: relative;
   height: 560px;
@@ -135,6 +151,8 @@
   height: 100%;
   z-index: 1;
 }
+
+/* Map title label */
 
 .map-overlay-label {
   position: absolute;
@@ -153,6 +171,105 @@
   font-size: 11px;
   font-weight: 600;
 }
+
+/* =================================
+   PERMANENT DISTRICT LABELS
+================================= */
+
+.district-name-label {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  color: #17385c;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 6px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.district-name-label::before {
+  display: none;
+}
+
+/* Selected district popup */
+
+.district-popup {
+  position: absolute;
+  z-index: 600;
+  right: 15px;
+  top: 15px;
+  width: 245px;
+  padding: 17px;
+  border: 1px solid #e3eaf3;
+  border-radius: 11px;
+  background: white;
+  box-shadow: 0 5px 25px #17385c22;
+}
+
+.district-popup h3 {
+  margin: 8px 0;
+  color: #1d2c45;
+  font-size: 18px;
+}
+
+.district-popup p {
+  color: #61738a;
+  font-size: 12px;
+}
+
+.district-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #edf1f6;
+}
+
+.district-detail strong {
+  color: #315c8d;
+  font-size: 11px;
+}
+
+.district-detail small {
+  color: #929eae;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.district-close {
+  float: right;
+  border: 0;
+  color: #64748b;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* =================================
+   LOADING AND ERROR
+================================= */
+
+.map-message {
+  position: absolute;
+  z-index: 500;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: white;
+  color: #17385c;
+  box-shadow: 0 3px 15px #00000020;
+}
+
+.map-error {
+  color: #dc2626;
+}
+
+/* =================================
+   MAP LEGEND
+================================= */
 
 .map-legend {
   display: flex;
@@ -175,9 +292,21 @@
   border-radius: 50%;
 }
 
-.legend-blue { background: #3479cf; }
-.legend-red { background: #e15b5b; }
-.legend-orange { background: #e7a23b; }
+.legend-blue {
+  background: #3479cf;
+}
+
+.legend-red {
+  background: #e15b5b;
+}
+
+.legend-orange {
+  background: #e7a23b;
+}
+
+/* =================================
+   INFORMATION NOTE
+================================= */
 
 .gis-note {
   display: flex;
@@ -203,86 +332,46 @@
   line-height: 1.6;
 }
 
-@media (max-width: 700px) {
-  .gis-page { padding: 20px 14px; }
-  .gis-heading { align-items: flex-start; flex-direction: column; }
-  .gis-info-grid { grid-template-columns: 1fr; gap: 9px; }
-  .map-wrapper { height: 430px; }
-  .map-panel-heading { gap: 10px; }
-  .map-legend { flex-direction: column; gap: 10px; }
-}
-
-/* District boundary labels */
-.district-tooltip {
-  background: #ffffff;
-  border: 1px solid #1769d2;
-  border-radius: 5px;
-  color: #17385c;
-  font-weight: 700;
-  padding: 6px 10px;
-  box-shadow: 0 2px 8px #00000020;
-}
-
-/* Selected district information */
-.district-popup {
-  position: absolute;
-  z-index: 600;
-  right: 15px;
-  top: 15px;
-  width: 245px;
-  padding: 17px;
-  border: 1px solid #e3eaf3;
-  border-radius: 11px;
-  background: white;
-  box-shadow: 0 5px 25px #17385c22;
-}
-
-.district-popup h3 {
-  margin: 8px 0;
-  color: #1d2c45;
-  font-size: 18px;
-}
-
-.district-popup p {
-  color: #61738a;
-  font-size: 12px;
-}
-
-.district-popup small {
-  color: #929eae;
-  font-size: 10px;
-  line-height: 1.5;
-}
-
-.district-close {
-  float: right;
-  border: 0;
-  color: #64748b;
-  background: transparent;
-  cursor: pointer;
-}
-
-.map-message {
-  position: absolute;
-  z-index: 500;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  padding: 12px 18px;
-  border-radius: 8px;
-  background: white;
-  color: #17385c;
-  box-shadow: 0 3px 15px #00000020;
-}
-
-.map-error {
-  color: #dc2626;
-}
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
 
 @media (max-width: 700px) {
+  .gis-page {
+    padding: 20px 14px;
+  }
+
+  .gis-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gis-info-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .map-wrapper {
+    height: 430px;
+  }
+
+  .map-panel-heading {
+    gap: 10px;
+  }
+
+  .map-legend {
+    flex-direction: column;
+    gap: 10px;
+  }
+
   .district-popup {
     width: 190px;
     right: 8px;
     top: 8px;
+  }
+
+  .district-name-label {
+    font-size: 9px;
+    padding: 2px 4px;
   }
 }
