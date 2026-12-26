@@ -1,292 +1,505 @@
 
 import { useState } from "react";
 import {
-  Activity, Ambulance, Building2, Map, MapPin, AlertTriangle,
-  BrainCircuit, Route, BarChart3, Settings, Users, Search,
-  Bell, Menu, X, Clock, ShieldCheck, TrendingUp, ChevronRight
+  Activity,
+  AlertTriangle,
+  Ambulance,
+  ArrowDownRight,
+  ArrowRight,
+  ArrowUpRight,
+  BarChart3,
+  Bell,
+  Building2,
+  CheckCircle2,
+  ChevronDown,
+  Clock,
+  Crosshair,
+  FileText,
+  Hospital,
+  LayoutDashboard,
+  Map,
+  MapPin,
+  Menu,
+  Navigation,
+  Radio,
+  Route,
+  Search,
+  Settings,
+  ShieldCheck,
+  Siren,
+  Truck,
+  Users,
+  X,
+  Zap,
 } from "lucide-react";
+
+import GISMap from "./GISMap";
 import "./index.css";
 
 const navigation = [
-  { name: "Dashboard", icon: BarChart3 },
+  { name: "Dashboard", icon: LayoutDashboard },
   { name: "Live Map & GIS", icon: Map },
-  { name: "Hospitals", icon: Building2 },
+  { name: "Hospitals", icon: Hospital },
   { name: "Ambulance Fleet", icon: Ambulance },
   { name: "Accident Management", icon: AlertTriangle },
-  { name: "Hotspot Detection", icon: MapPin },
-  { name: "Ambulance Placement", icon: BrainCircuit },
-  { name: "Emergency Dispatch", icon: Activity },
+  { name: "Hotspot Detection", icon: Crosshair },
+  { name: "Ambulance Placement", icon: Truck },
+  { name: "Emergency Dispatch", icon: Siren },
   { name: "Route Optimization", icon: Route },
-  { name: "Analytics & Reports", icon: TrendingUp },
+  { name: "Analytics & Reports", icon: BarChart3 },
 ];
 
 const modules = [
   {
-    title: "Hospital Management",
-    description: "Manage hospital locations, facilities and emergency services.",
-    icon: Building2,
+    title: "Live Map & GIS",
+    description: "Explore hospitals, districts and emergency locations.",
+    icon: Map,
     color: "blue",
-    status: "Foundation",
+  },
+  {
+    title: "Hospital Management",
+    description: "Manage hospital locations and emergency facilities.",
+    icon: Hospital,
+    color: "green",
   },
   {
     title: "Ambulance Fleet",
-    description: "Manage ambulance locations, availability and capabilities.",
+    description: "Monitor ambulance availability and fleet information.",
     icon: Ambulance,
-    color: "green",
-    status: "Foundation",
+    color: "purple",
   },
   {
-    title: "Accident Analysis",
-    description: "Review accident records and identify regional patterns.",
+    title: "Accident Management",
+    description: "Manage and analyze road accident records.",
     icon: AlertTriangle,
     color: "orange",
-    status: "Data required",
   },
   {
     title: "Hotspot Detection",
-    description: "Identify accident-prone areas using spatial analysis.",
-    icon: MapPin,
-    color: "purple",
-    status: "Planned",
+    description: "Identify accident-prone locations using ML.",
+    icon: Crosshair,
+    color: "red",
   },
   {
-    title: "Optimal Placement",
-    description: "Find suitable ambulance deployment locations.",
-    icon: BrainCircuit,
+    title: "Ambulance Placement",
+    description: "Analyze optimal ambulance coverage locations.",
+    icon: Truck,
     color: "cyan",
-    status: "Planned",
+  },
+  {
+    title: "Emergency Dispatch",
+    description: "Simulate emergency ambulance dispatch.",
+    icon: Siren,
+    color: "pink",
   },
   {
     title: "Route Optimization",
-    description: "Calculate efficient routes for emergency response.",
-    icon: Route,
-    color: "pink",
-    status: "Planned",
+    description: "Explore optimized routes to emergency locations.",
+    icon: Navigation,
+    color: "indigo",
+  },
+  {
+    title: "Analytics & Reports",
+    description: "View project analytics and performance reports.",
+    icon: BarChart3,
+    color: "yellow",
   },
 ];
+
+function StatCard({ title, value, subtitle, icon: Icon, color }) {
+  return (
+    <div className="stat-card">
+      <div className={`stat-icon ${color}`}>
+        <Icon size={21} />
+      </div>
+
+      <div className="stat-details">
+        <p>{title}</p>
+        <h2>{value}</h2>
+        <span>{subtitle}</span>
+      </div>
+    </div>
+  );
+}
+
+function Infrastructure() {
+  const services = [
+    { name: "Frontend Application", status: "Operational" },
+    { name: "GIS Map Service", status: "Under Development" },
+    { name: "Backend API", status: "Not Connected" },
+    { name: "PostgreSQL + PostGIS", status: "Not Connected" },
+    { name: "ML Prediction Engine", status: "Under Development" },
+  ];
+
+  return (
+    <div className="panel">
+      <div className="panel-heading">
+        <div>
+          <h3>System Infrastructure</h3>
+          <p>Project component status</p>
+        </div>
+        <Settings size={19} />
+      </div>
+
+      <div className="infrastructure-list">
+        {services.map((service) => (
+          <div className="infrastructure-item" key={service.name}>
+            <div className="infra-name">
+              <span className="infra-dot" />
+              <span>{service.name}</span>
+            </div>
+
+            <span className="infra-status">{service.status}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function ActivityPanel() {
+  const activities = [
+    {
+      title: "Dashboard initialized",
+      description: "SafeRoute AI frontend is running.",
+      time: "Project setup",
+      icon: CheckCircle2,
+    },
+    {
+      title: "GIS module preparation",
+      description: "Himachal Pradesh district map integration.",
+      time: "In progress",
+      icon: MapPin,
+    },
+    {
+      title: "Data integration pending",
+      description: "Official hospital and ambulance data required.",
+      time: "Pending",
+      icon: FileText,
+    },
+  ];
+
+  return (
+    <div className="panel">
+      <div className="panel-heading">
+        <div>
+          <h3>Recent Activity</h3>
+          <p>Project development updates</p>
+        </div>
+        <Activity size={19} />
+      </div>
+
+      <div className="activity-list">
+        {activities.map((item, index) => {
+          const Icon = item.icon;
+
+          return (
+            <div className="activity-item" key={index}>
+              <div className="activity-icon">
+                <Icon size={17} />
+              </div>
+
+              <div className="activity-content">
+                <h4>{item.title}</h4>
+                <p>{item.description}</p>
+                <span>{item.time}</span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function Dashboard({ setActivePage }) {
+  return (
+    <div className="dashboard-content">
+      <div className="welcome-banner">
+        <div className="welcome-text">
+          <span className="welcome-label">
+            <Zap size={13} /> EMERGENCY INTELLIGENCE PLATFORM
+          </span>
+
+          <h1>Welcome to SafeRoute AI</h1>
+
+          <p>
+            AI-powered ambulance intelligence, accident analysis and
+            emergency response planning for Himachal Pradesh.
+          </p>
+
+          <button
+            className="banner-button"
+            onClick={() => setActivePage("Live Map & GIS")}
+          >
+            Explore GIS Map <ArrowRight size={16} />
+          </button>
+        </div>
+
+        <div className="banner-illustration">
+          <div className="banner-circle">
+            <Ambulance size={75} strokeWidth={1.2} />
+          </div>
+          <div className="banner-pulse">
+            <Activity size={28} />
+          </div>
+        </div>
+      </div>
+
+      <div className="section-heading">
+        <div>
+          <h2>Platform Overview</h2>
+          <p>Current project data and infrastructure overview</p>
+        </div>
+        <span className="live-indicator">
+          <span /> Development Mode
+        </span>
+      </div>
+
+      <div className="stats-grid">
+        <StatCard
+          title="Hospitals"
+          value="—"
+          subtitle="Data integration pending"
+          icon={Hospital}
+          color="blue"
+        />
+
+        <StatCard
+          title="Ambulances"
+          value="—"
+          subtitle="Fleet data unverified"
+          icon={Ambulance}
+          color="green"
+        />
+
+        <StatCard
+          title="Accident Records"
+          value="—"
+          subtitle="Verified records pending"
+          icon={AlertTriangle}
+          color="orange"
+        />
+
+        <StatCard
+          title="Districts Covered"
+          value="12"
+          subtitle="Himachal Pradesh"
+          icon={MapPin}
+          color="purple"
+        />
+      </div>
+
+      <div className="section-heading modules-heading">
+        <div>
+          <h2>Platform Modules</h2>
+          <p>Explore the SafeRoute AI capabilities</p>
+        </div>
+      </div>
+
+      <div className="modules-grid">
+        {modules.map((module) => {
+          const Icon = module.icon;
+
+          return (
+            <button
+              className="module-card"
+              key={module.title}
+              onClick={() => setActivePage(
+                module.title === "Hospital Management"
+                  ? "Hospitals"
+                  : module.title
+              )}
+            >
+              <div className={`module-icon ${module.color}`}>
+                <Icon size={22} />
+              </div>
+
+              <div className="module-card-text">
+                <h3>{module.title}</h3>
+                <p>{module.description}</p>
+              </div>
+
+              <ArrowUpRight className="module-arrow" size={17} />
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="bottom-grid">
+        <Infrastructure />
+        <ActivityPanel />
+      </div>
+
+      <div className="dashboard-footer">
+        <ShieldCheck size={15} />
+        SafeRoute AI · Himachal Pradesh · Development Version
+      </div>
+    </div>
+  );
+}
+
+function PlaceholderPage({ page }) {
+  const current = navigation.find((item) => item.name === page);
+  const Icon = current?.icon || Activity;
+
+  return (
+    <div className="dashboard-content">
+      <div className="section-heading">
+        <div>
+          <h2>{page}</h2>
+          <p>SafeRoute AI project module</p>
+        </div>
+      </div>
+
+      <div className="panel" style={{ padding: 30 }}>
+        <div className="module-icon blue">
+          <Icon size={30} />
+        </div>
+
+        <h2 style={{ marginTop: 18 }}>{page}</h2>
+
+        <p style={{ color: "#718096", marginTop: 8 }}>
+          This module is planned for a future development phase.
+          Its functionality will be connected as the backend and
+          verified datasets become available.
+        </p>
+
+        <div style={{ marginTop: 20 }}>
+          <span className="infra-status">Under Development</span>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function App() {
   const [activePage, setActivePage] = useState("Dashboard");
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
+  const openPage = (page) => {
+    setActivePage(page);
+    setSidebarOpen(false);
+  };
+
   return (
     <div className="app-shell">
+      {sidebarOpen && (
+        <div
+          className="sidebar-backdrop"
+          onClick={() => setSidebarOpen(false)}
+        />
+      )}
+
       <aside className={`sidebar ${sidebarOpen ? "sidebar-open" : ""}`}>
         <div className="brand">
-          <div className="brand-icon"><Activity size={24} /></div>
-          <div>
+          <div className="brand-logo">
+            <Activity size={25} />
+          </div>
+
+          <div className="brand-text">
             <h2>SafeRoute <span>AI</span></h2>
             <p>Emergency Intelligence</p>
           </div>
-          <button className="mobile-close" onClick={() => setSidebarOpen(false)}>
+
+          <button
+            className="mobile-close"
+            onClick={() => setSidebarOpen(false)}
+          >
             <X size={20} />
           </button>
         </div>
 
-        <div className="sidebar-label">WORKSPACE</div>
-        <nav className="nav-list">
+        <div className="sidebar-label">MAIN MENU</div>
+
+        <nav className="sidebar-nav">
           {navigation.map((item) => {
             const Icon = item.icon;
+
             return (
               <button
                 key={item.name}
-                className={`nav-item ${activePage === item.name ? "active" : ""}`}
-                onClick={() => {
-                  setActivePage(item.name);
-                  setSidebarOpen(false);
-                }}
+                className={`nav-item ${
+                  activePage === item.name ? "active" : ""
+                }`}
+                onClick={() => openPage(item.name)}
               >
-                <Icon size={18} />
+                <Icon size={19} />
                 <span>{item.name}</span>
-                {activePage === item.name && <span className="active-dot" />}
+
+                {activePage === item.name && (
+                  <span className="nav-active-dot" />
+                )}
               </button>
             );
           })}
         </nav>
 
         <div className="sidebar-bottom">
-          <div className="system-status">
-            <span className="status-dot" />
+          <div className="sidebar-emergency">
+            <div className="emergency-icon">
+              <Radio size={19} />
+            </div>
             <div>
-              <strong>Development Mode</strong>
-              <small>Local environment</small>
+              <h4>SafeRoute AI</h4>
+              <p>Development environment</p>
             </div>
           </div>
-          <button className="nav-item">
-            <Settings size={18} />
-            <span>Settings</span>
-          </button>
-          <div className="sidebar-footer">SAFEROUTE AI · HIMACHAL PRADESH</div>
+
+          <div className="sidebar-version">
+            <span>Version 1.0.0</span>
+            <span>© 2026</span>
+          </div>
         </div>
       </aside>
 
-      {sidebarOpen && (
-        <div className="sidebar-overlay" onClick={() => setSidebarOpen(false)} />
-      )}
-
-      <main className="main-content">
+      <main className="main-area">
         <header className="topbar">
           <div className="topbar-left">
-            <button className="mobile-menu" onClick={() => setSidebarOpen(true)}>
-              <Menu size={22} />
+            <button
+              className="menu-button"
+              onClick={() => setSidebarOpen(true)}
+            >
+              <Menu size={21} />
             </button>
-            <div>
-              <p className="breadcrumb">Workspace / {activePage}</p>
-              <h1>{activePage === "Dashboard" ? "Emergency Response Dashboard" : activePage}</h1>
+
+            <div className="breadcrumb">
+              <span>SafeRoute AI</span>
+              <span>/</span>
+              <strong>{activePage}</strong>
             </div>
           </div>
-          <div className="topbar-actions">
-            <div className="location-chip"><MapPin size={15} /> Himachal Pradesh</div>
-            <button className="icon-button" aria-label="Search"><Search size={19} /></button>
-            <button className="icon-button notification" aria-label="Notifications">
-              <Bell size={19} /><span />
+
+          <div className="topbar-right">
+            <div className="topbar-search">
+              <Search size={16} />
+              <span>Search modules...</span>
+            </div>
+
+            <button className="notification-button">
+              <Bell size={19} />
+              <span />
             </button>
-            <div className="user-avatar">SA</div>
+
+            <div className="profile">
+              <div className="profile-avatar">SA</div>
+              <div className="profile-text">
+                <strong>Administrator</strong>
+                <span>Project Admin</span>
+              </div>
+              <ChevronDown size={15} />
+            </div>
           </div>
         </header>
 
-        <div className="dashboard-content">
-          <section className="welcome-banner">
-            <div className="welcome-text">
-              <span className="eyebrow">INTELLIGENT EMERGENCY MANAGEMENT</span>
-              <h2>Smarter emergency response<br />starts here.</h2>
-              <p>Monitor emergency resources, analyze accident patterns and support faster response across Himachal Pradesh.</p>
-              <button className="primary-button" onClick={() => setActivePage("Live Map & GIS")}>
-                Explore GIS Map <ChevronRight size={17} />
-              </button>
-            </div>
-            <div className="banner-visual">
-              <div className="visual-ring ring-one" />
-              <div className="visual-ring ring-two" />
-              <div className="visual-center"><Activity size={42} /></div>
-              <div className="visual-pin pin-one"><MapPin size={18} /></div>
-              <div className="visual-pin pin-two"><Ambulance size={18} /></div>
-              <div className="visual-pin pin-three"><Building2 size={18} /></div>
-            </div>
-          </section>
-
-          <div className="section-heading">
-            <div>
-              <h2>Platform Overview</h2>
-              <p>Verified operational statistics will appear here after data integration.</p>
-            </div>
-            <span className="demo-label">DATA NOT CONNECTED</span>
-          </div>
-
-          <section className="stats-grid">
-            <StatCard icon={Building2} title="Hospitals" value="—" note="Awaiting verification" color="blue" />
-            <StatCard icon={Ambulance} title="Ambulances" value="—" note="Fleet data pending" color="green" />
-            <StatCard icon={AlertTriangle} title="Accident Records" value="—" note="Verified records pending" color="orange" />
-            <StatCard icon={MapPin} title="Districts" value="12" note="Himachal Pradesh" color="purple" />
-          </section>
-
-          <section className="modules-section">
-            <div className="section-heading">
-              <div>
-                <h2>Core Platform Modules</h2>
-                <p>Manage resources and access SafeRoute AI capabilities.</p>
-              </div>
-              <button className="text-button" onClick={() => setActivePage("Analytics & Reports")}>
-                View analytics <ChevronRight size={16} />
-              </button>
-            </div>
-
-            <div className="modules-grid">
-              {modules.map((module) => {
-                const Icon = module.icon;
-                return (
-                  <button
-                    className="module-card"
-                    key={module.title}
-                    onClick={() => setActivePage(module.title)}
-                  >
-                    <div className={`module-icon ${module.color}`}><Icon size={21} /></div>
-                    <div className="module-status">{module.status}</div>
-                    <h3>{module.title}</h3>
-                    <p>{module.description}</p>
-                    <div className="module-link">Open module <ChevronRight size={15} /></div>
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-
-          <section className="bottom-grid">
-            <div className="panel">
-              <div className="panel-heading">
-                <div>
-                  <h3>System Infrastructure</h3>
-                  <p>Development components and integration status</p>
-                </div>
-                <ShieldCheck size={20} className="panel-icon" />
-              </div>
-              <div className="infrastructure-list">
-                <Infrastructure name="React + Vite Frontend" status="Running" good />
-                <Infrastructure name="FastAPI Backend" status="Not connected" />
-                <Infrastructure name="PostgreSQL + PostGIS" status="Not connected" />
-                <Infrastructure name="AI / ML Services" status="Planned" />
-              </div>
-            </div>
-
-            <div className="panel">
-              <div className="panel-heading">
-                <div>
-                  <h3>Project Activity</h3>
-                  <p>Development milestones</p>
-                </div>
-                <Clock size={20} className="panel-icon" />
-              </div>
-              <div className="activity-list">
-                <ActivityItem title="Frontend initialized" detail="React + Vite environment" done />
-                <ActivityItem title="Dashboard interface" detail="Current development stage" done />
-                <ActivityItem title="Backend integration" detail="FastAPI setup pending" />
-                <ActivityItem title="Database integration" detail="PostGIS setup pending" />
-              </div>
-            </div>
-          </section>
-
-          <footer className="page-footer">
-            <span>SafeRoute AI · Intelligent Emergency Response Platform</span>
-            <span>Prototype · Not for live emergency dispatch</span>
-          </footer>
-        </div>
+        {activePage === "Live Map & GIS" ? (
+          <GISMap />
+        ) : activePage === "Dashboard" ? (
+          <Dashboard setActivePage={openPage} />
+        ) : (
+          <PlaceholderPage page={activePage} />
+        )}
       </main>
-    </div>
-  );
-}
-
-function StatCard({ icon: Icon, title, value, note, color }) {
-  return (
-    <div className="stat-card">
-      <div className={`stat-icon ${color}`}><Icon size={21} /></div>
-      <div className="stat-title">{title}</div>
-      <div className="stat-value">{value}</div>
-      <div className="stat-note">{note}</div>
-    </div>
-  );
-}
-
-function Infrastructure({ name, status, good }) {
-  return (
-    <div className="infrastructure-row">
-      <span className="infra-name">{name}</span>
-      <span className={`infra-status ${good ? "good" : ""}`}>
-        <span />{status}
-      </span>
-    </div>
-  );
-}
-
-function ActivityItem({ title, detail, done }) {
-  return (
-    <div className="activity-item">
-      <div className={`activity-marker ${done ? "done" : ""}`}>
-        {done ? "✓" : "·"}
-      </div>
-      <div>
-        <strong>{title}</strong>
-        <p>{detail}</p>
-      </div>
     </div>
   );
 }
