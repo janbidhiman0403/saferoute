@@ -1,8 +1,4 @@
 
-/* =================================
-   GIS PAGE
-================================= */
-
 .gis-page {
   padding: 30px 38px;
   max-width: 1600px;
@@ -48,10 +44,6 @@
   font-size: 11px;
 }
 
-/* =================================
-   INFORMATION CARDS
-================================= */
-
 .gis-info-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -91,9 +83,7 @@
   font-size: 10px;
 }
 
-/* =================================
-   MAP PANEL
-================================= */
+/* Map panel */
 
 .map-panel {
   overflow: hidden;
@@ -136,14 +126,17 @@
   background: #20b887;
 }
 
-/* =================================
-   MAP CONTAINER
-================================= */
+.map-status.status-error {
+  color: #dc2626;
+}
+
+/* Map dimensions */
 
 .map-wrapper {
   position: relative;
   height: 560px;
   border-top: 1px solid #e9edf4;
+  background: #eaf0f5;
 }
 
 .hp-map {
@@ -152,7 +145,7 @@
   z-index: 1;
 }
 
-/* Map title label */
+/* Map location label */
 
 .map-overlay-label {
   position: absolute;
@@ -172,35 +165,28 @@
   font-weight: 600;
 }
 
-/* =================================
-   PERMANENT DISTRICT LABELS
-================================= */
+/* District hover tooltip */
 
-.district-name-label {
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid #cbd5e1;
-  border-radius: 5px;
+.district-tooltip {
+  background: #ffffff;
+  border: 1px solid #1769d2;
+  border-radius: 6px;
   color: #17385c;
-  font-size: 11px;
-  font-weight: 800;
-  padding: 3px 6px;
-  white-space: nowrap;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 10px;
+  box-shadow: 0 2px 8px #00000020;
 }
 
-.district-name-label::before {
-  display: none;
-}
-
-/* Selected district popup */
+/* Selected district information */
 
 .district-popup {
   position: absolute;
   z-index: 600;
   right: 15px;
   top: 15px;
-  width: 245px;
-  padding: 17px;
+  width: 250px;
+  padding: 18px;
   border: 1px solid #e3eaf3;
   border-radius: 11px;
   background: white;
@@ -208,34 +194,41 @@
 }
 
 .district-popup h3 {
-  margin: 8px 0;
+  margin: 9px 0;
   color: #1d2c45;
-  font-size: 18px;
+  font-size: 19px;
 }
 
 .district-popup p {
+  margin: 0 0 14px;
   color: #61738a;
   font-size: 12px;
 }
 
-.district-detail {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  margin-top: 12px;
-  padding-top: 10px;
-  border-top: 1px solid #edf1f6;
+.district-popup small {
+  display: block;
+  margin-top: 13px;
+  color: #929eae;
+  font-size: 10px;
+  line-height: 1.6;
 }
 
-.district-detail strong {
-  color: #315c8d;
+.district-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 0;
+  border-top: 1px solid #edf1f5;
   font-size: 11px;
 }
 
-.district-detail small {
-  color: #929eae;
+.district-detail span {
+  color: #718097;
+}
+
+.district-detail strong {
+  color: #53637b;
   font-size: 10px;
-  line-height: 1.5;
 }
 
 .district-close {
@@ -246,13 +239,11 @@
   cursor: pointer;
 }
 
-/* =================================
-   LOADING AND ERROR
-================================= */
+/* Map loading and error messages */
 
 .map-message {
   position: absolute;
-  z-index: 500;
+  z-index: 700;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -261,15 +252,14 @@
   background: white;
   color: #17385c;
   box-shadow: 0 3px 15px #00000020;
+  font-size: 12px;
 }
 
 .map-error {
   color: #dc2626;
 }
 
-/* =================================
-   MAP LEGEND
-================================= */
+/* Map legend */
 
 .map-legend {
   display: flex;
@@ -304,9 +294,7 @@
   background: #e7a23b;
 }
 
-/* =================================
-   INFORMATION NOTE
-================================= */
+/* Information note */
 
 .gis-note {
   display: flex;
@@ -332,9 +320,7 @@
   line-height: 1.6;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+/* Responsive layout */
 
 @media (max-width: 700px) {
   .gis-page {
@@ -356,6 +342,7 @@
   }
 
   .map-panel-heading {
+    align-items: flex-start;
     gap: 10px;
   }
 
@@ -368,10 +355,5 @@
     width: 190px;
     right: 8px;
     top: 8px;
-  }
-
-  .district-name-label {
-    font-size: 9px;
-    padding: 2px 4px;
   }
 }

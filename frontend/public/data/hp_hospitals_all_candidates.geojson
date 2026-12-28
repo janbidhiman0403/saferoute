@@ -1,0 +1,1270 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.29683,
+          32.108351
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0047",
+        "hospital_name": "ANAND HOSPITAL",
+        "district": "Kangra",
+        "address": "Anand Hospital, NH20 Tanda Kangra Bye Pass Road, Dehraarla, Bodarballa, Kangra, Himachal Pradesh, 176001, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.940484,
+          32.195606
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0049",
+        "hospital_name": "Ashok Memorial Hospital",
+        "district": "Kangra",
+        "address": "Ashok Memorial Hospital, SH 22, Raja Ka Talab, Jawali, Kangra, Himachal Pradesh, 176021, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3787904,
+          32.1069869
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0051",
+        "hospital_name": "CH Nagrota Bagwan",
+        "district": "Kangra",
+        "address": "Nagrota Bagwan, Kangra, Himachal Pradesh, 176047, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6428633,
+          32.0511642
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0055",
+        "hospital_name": "Civil Hospital Baijnath",
+        "district": "Kangra",
+        "address": "Civil Hospital, Bajinath, NH154, Qasba, Baijnath, Kangra, Himachal Pradesh, 176125, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6472531,
+          31.941717
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0055",
+        "hospital_name": "Civil Hospital Baijnath",
+        "district": "Kangra",
+        "address": "Civil Hospital, Chadiar, MDR 43, Chobin, Baijnath, Kangra, Himachal Pradesh, 176088, India",
+        "review_status": "rejected_wrong_facility",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": true,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2127669,
+          31.8819861
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0056",
+        "hospital_name": "Civil Hospital Dehra",
+        "district": "Kangra",
+        "address": "Civil Hospital, Dehra, Jwalamukhi - Raja ka Talab State Highway, Diyara, Dehra Gopipur, Dehra, Kangra, Himachal Pradesh, 177101, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2729831,
+          32.1029894
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0057",
+        "hospital_name": "Civil Hospital KANGRA",
+        "district": "Kangra",
+        "address": "Civil Hospital, Kangra, NH503, Old Kangra, Kangra, Himachal Pradesh, 176001, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5348342,
+          32.1077609
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0058",
+        "hospital_name": "Civil Hospital Palampur",
+        "district": "Kangra",
+        "address": "Civil Hospital, Palampur, NH 20, Committee area, Nihang, Palampur, Kangra, Himachal Pradesh, 176061, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3212128,
+          31.8680889
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0062",
+        "hospital_name": "COMMUNITY HEALTH CENTRE Jawalamukhi",
+        "district": "Kangra",
+        "address": "Community Health Centre, Jawalamukhi, Jwalamukhi Bypass, Jwalamukhi, Jawalamukhi, Kangra, Himachal Pradesh, 176031, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0135232,
+          32.1427307
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0063",
+        "hospital_name": "COMMUNITY HEALTH CENTRE Jawali",
+        "district": "Kangra",
+        "address": "Community Health Centre, Jawali, Jwalamukhi - Raja ka Talab State Highway, Jawali, Kangra, Himachal Pradesh, 176023, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2832867,
+          32.1163515
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0067",
+        "hospital_name": "DR  NEENA PAHWA HOSPITAL",
+        "district": "Kangra",
+        "address": "Dr. Neena Pahwa Hospital, NH503, Old Kangra, Kangra, Himachal Pradesh, 176001, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3554813,
+          32.1912594
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0070",
+        "hospital_name": "Fatehpur CH",
+        "district": "Kangra",
+        "address": "Fatehpur, Dharamshala, Kangra, Himachal Pradesh, 176057, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9444294,
+          32.1123095
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0070",
+        "hospital_name": "Fatehpur CH",
+        "district": "Kangra",
+        "address": "Fatehpur, Kangra, Himachal Pradesh, 176053, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8501415,
+          32.2807145
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0073",
+        "hospital_name": "JVR EYE HOSPITAL",
+        "district": "Kangra",
+        "address": "JVR Eye Hospital, SH27, Jassur, Nurpur, Kangra, Himachal Pradesh, 176201, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5300674,
+          32.0957832
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0076",
+        "hospital_name": "KARAN HOSPITAL PALAMPUR",
+        "district": "Kangra",
+        "address": "Karan Hospital, Kangra, NH 20, Committee area, Nihang, Palampur, Kangra, Himachal Pradesh, 176061, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7850415,
+          32.2804026
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0078",
+        "hospital_name": "Lifeline Hospital",
+        "district": "Kangra",
+        "address": "Lifeline Hospital, NH154, Kandwal, Nurpur, Kangra, Himachal Pradesh, 176201, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5131851,
+          32.0824631
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0079",
+        "hospital_name": "Mela Mal Sood Rotary Eye Hospital",
+        "district": "Kangra",
+        "address": "Mela Mal Sood Rotary Eye Hospital, NH 154, Naranda, Maranda, Palampur, Kangra, Himachal Pradesh, 176102, India",
+        "review_status": "coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0828741,
+          32.0535511
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0080",
+        "hospital_name": "Nagrota Surian CHC",
+        "district": "Kangra",
+        "address": "CHC, Nagrota Surian, Jwalamukhi - Raja ka Talab State Highway, Shakri, Nagrota Surian, Jawali, Kangra, Himachal Pradesh, 176027, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8839627,
+          32.2997393
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0083",
+        "hospital_name": "NURPUR CH",
+        "district": "Kangra",
+        "address": "Nurpur, Kangra, Himachal Pradesh, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3874964,
+          32.1107931
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0084",
+        "hospital_name": "PANCHSHEEL NURSING HOME PVT LTD",
+        "district": "Kangra",
+        "address": "Panchsheel Nursing Home Pvt Ltd, NH154, Majhethli Uparli, Nagrota Bagwan, Kangra, Himachal Pradesh, 176047, India",
+        "review_status": "coordinate_conflict_manual_review",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": true,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2744217,
+          32.1077253
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0091",
+        "hospital_name": "S M EYE HOSPITAL KANGRA",
+        "district": "Kangra",
+        "address": "S.M Eye Hospital, NH503, Old Kangra, Kangra, Himachal Pradesh, 176001, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9113552,
+          32.2074685
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0096",
+        "hospital_name": "SURYA HOSPITAL",
+        "district": "Kangra",
+        "address": "Surya Hospital, SH27, Raja Ka Talab, Nurpur, Kangra, Himachal Pradesh, 176051, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4612244,
+          31.9055067
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0097",
+        "hospital_name": "Thural CH",
+        "district": "Kangra",
+        "address": "Thural, Kangra, Himachal Pradesh, 176107, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5510776,
+          32.1065194
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0098",
+        "hospital_name": "Vivekanand Medical Institute",
+        "district": "Kangra",
+        "address": "Vivekanand Medical Institute, SH17, Nihang, Palampur, Kangra, Himachal Pradesh, 176061, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3195375,
+          32.2127284
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0099",
+        "hospital_name": "ZONAL HOSPITAL DHARAMSALA",
+        "district": "Kangra",
+        "address": "Zonal Hospital, Dharamshala, Dharamshala Road, Chungi, Kotwali Bazaar, Dharamshala, Kangra, Himachal Pradesh, 176215, India",
+        "review_status": "manual_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_manual_review.csv; kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4993705,
+          31.6957393
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0029",
+        "hospital_name": "AASTHA HOSPITAL",
+        "district": "Hamirpur",
+        "address": "Aastha Hospital & IVF Centre, Hamirpur, NH3, Hamirpur, Himachal Pradesh, 177001, India",
+        "review_status": "official_map_coordinates_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv",
+        "evidence_url": "https://aasthahospital.in/contact-us/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.464296,
+          31.5273595
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0032",
+        "hospital_name": "Barsar CH",
+        "district": "Hamirpur",
+        "address": "Barsar, Hamirpur, Himachal Pradesh, 174305, India",
+        "review_status": "rejected_locality_only",
+        "final_verification_status": "pending",
+        "rejected_candidate": true,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv; hamirpur_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.52633627541573,
+          31.680708386027092
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0038",
+        "hospital_name": "DRRKGMC Medical College cum DH Hamirpur",
+        "district": "Hamirpur",
+        "address": "RKGMC Hamirpur Hospital, opposite Emergency Gate, near Rama Optical Shop, Hamirpur, Himachal Pradesh 177001",
+        "review_status": "google_maps_entrance_pin_pending_independent_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv",
+        "evidence_url": "https://www.google.com/maps/search/?api=1&query=31.680708386027092,76.52633627541573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4537206,
+          31.634204
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0039",
+        "hospital_name": "Galore CHC",
+        "district": "Hamirpur",
+        "address": "CHC, Galore, Galore, Hamirpur, Himachal Pradesh, 177020, India",
+        "review_status": "facility_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv; hamirpur_geocoding_candidates.csv",
+        "evidence_url": "https://nimhanschildprotect.in/wp-content/uploads/2023/09/SAMVAD-Sampark-Setu.pdf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3434752,
+          31.7819445
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0040",
+        "hospital_name": "Nadaun CH",
+        "district": "Hamirpur",
+        "address": "Nadaun, Hamirpur, Himachal Pradesh, 177033, India",
+        "review_status": "rejected_locality_only",
+        "final_verification_status": "pending",
+        "rejected_candidate": true,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv; hamirpur_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5360767,
+          31.670818
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0042",
+        "hospital_name": "Sai Hospital",
+        "district": "Hamirpur",
+        "address": "Sai Hospital, Dugha, Hamirpur Bypass, Hamirpur, Himachal Pradesh, 177029, India",
+        "review_status": "address_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_manual_review.csv; hamirpur_geocoding_candidates.csv",
+        "evidence_url": "https://www.saihospital.co.in/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2628706,
+          31.4300718
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0100",
+        "hospital_name": "COMMUNITY HEALTH CENTRE Sangla",
+        "district": "Kinnaur",
+        "address": "Community Health Centre, Sangla, Sangla Chitkul Road, Sangla, Kinnaur, Himachal Pradesh, 172106, India",
+        "review_status": "facility_name_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kinnaur_manual_review.csv; kinnaur_geocoding_candidates.csv",
+        "evidence_url": "https://hpsbys.in/content/iuu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.59754,
+          31.76271
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0101",
+        "hospital_name": "COMMUNITY HEALTHCENTRE Pooh",
+        "district": "Kinnaur",
+        "address": "CHC Pooh, QH7X+32G, Pooh, Up Mohal Pooh, Kinnaur, Himachal Pradesh 172111",
+        "review_status": "facility_name_address_match_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kinnaur_manual_review.csv",
+        "evidence_url": "https://mapcarta.com/N7165541971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8855987,
+          31.5748507
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0102",
+        "hospital_name": "PRIMARY HEALTH CENTRE Nichar",
+        "district": "Kinnaur",
+        "address": "New Primary Health Centre, NH5, Chhota Kamba, Nigulsari, Nichar, Kinnaur, Himachal Pradesh, 172115, India",
+        "review_status": "coordinate_conflict_manual_review",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": true,
+        "field_verified": false,
+        "source_files": "kinnaur_manual_review.csv; kinnaur_geocoding_candidates.csv",
+        "evidence_url": "https://hpsbys.in/content/iuu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2670414,
+          31.539412
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0104",
+        "hospital_name": "Regional Hospital Reckong Peo",
+        "district": "Kinnaur",
+        "address": "Reckong Peo Regional Hospital, NH505A, Sharbo, Rekong Peo, Kalpa, Kinnaur, Himachal Pradesh, 172107, India",
+        "review_status": "address_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kinnaur_manual_review.csv; kinnaur_geocoding_candidates.csv",
+        "evidence_url": "https://hpkinnaur.nic.in/public-utility/regional-hospital-kinnaur/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1110358,
+          31.9535458
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0108",
+        "hospital_name": "CITY HOSPITAL",
+        "district": "Kullu",
+        "address": "City Hospital, Old Kulu Highway, Sarwari Bazaar, Shastri Nagar, Kullu, Himachal Pradesh, 175101, India",
+        "review_status": "facility_identity_supported_address_conflict_coordinate_pending_manual_map_check",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": true,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://hppcb.nic.in/pdf/HCFs_Id_barcode.pdf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1859744,
+          32.2458867
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0111",
+        "hospital_name": "Civil Hospital Manali",
+        "district": "Kullu",
+        "address": "Civil Hospital, Manali, Way to Hadimba, Bhajogi, Dunghri, Manali, Kullu, Himachal Pradesh, 175131, India",
+        "review_status": "alternate_candidate_not_confirmed",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://mapcarta.com/N7007287760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1877726,
+          32.2387613
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0111",
+        "hospital_name": "Civil Hospital Manali",
+        "district": "Kullu",
+        "address": "Civil Hospital, Manali, Kullu Manali Highway, Model Town, Nasogi, Manali, Kullu, Himachal Pradesh, 175131, India",
+        "review_status": "official_facility_identity_location_supported_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://hpsbys.in/content/iuu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5775362,
+          31.4231547
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0112",
+        "hospital_name": "Civil Hospital Nirmand",
+        "district": "Kullu",
+        "address": "Civil Hospital, Nirmand, NH5, Talai, Nirsu, Rampur, Kullu, Himachal Pradesh, 172001, India",
+        "review_status": "district_identity_supported_address_review_required",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://pmjayhospitals.com/hospital/civil-hospital-nirmand/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.18865129809467,
+          32.24512756059541
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0115",
+        "hospital_name": "Lady Willingdon Hospital",
+        "district": "Kullu",
+        "address": "Lady Willingdon Hospital, Telephone Exchange Road, Model Town, Nasogi, Manali, Kullu, Himachal Pradesh, 175131, India",
+        "review_status": "user_map_pin_confirmed_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://manalihospital.com/contact-us/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.10979992506769,
+          31.945338890072815
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0116",
+        "hospital_name": "Laxmi Eye Centre Shastri Nagar",
+        "district": "Kullu",
+        "address": "Laxmi Eye Centre, Old Kulu Highway, Sarwari Bazaar, Shastri Nagar, Kullu, Himachal Pradesh, 175101, India",
+        "review_status": "user_map_pin_confirmed_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://laxmieyecentre.com/index.php/contact-us/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1118845,
+          31.9565062
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0121",
+        "hospital_name": "REGIONAL HOSPITAL KULLU",
+        "district": "Kullu",
+        "address": "Regional Hospital, Kullu, Old Kulu Highway, Sarwari Bazaar, Shastri Nagar, Kullu, Himachal Pradesh, 175101, India",
+        "review_status": "official_address_coordinate_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://hpkullu.nic.in/public-utility/government-regional-hospital-kullu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1499819,
+          31.8952057
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0122",
+        "hospital_name": "SRI  HARIHAR HOSPITAL KULLU",
+        "district": "Kullu",
+        "address": "Sri Harihar Hospital, NH3, Hathithan, Bhuntar, Kullu, Himachal Pradesh, 175122, India",
+        "review_status": "rejected_wrong_facility",
+        "final_verification_status": "pending",
+        "rejected_candidate": true,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://www.practo.com/kullu/hospital/sri-harihar-hospital-kullu-neoli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1499819,
+          31.8952057
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0123",
+        "hospital_name": "SRI HARIHAR HOSPITAL BHUNTAR",
+        "district": "Kullu",
+        "address": "Sri Harihar Hospital, NH3, Hathithan, Bhuntar, Kullu, Himachal Pradesh, 175122, India",
+        "review_status": "facility_address_cross_checked_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv; kullu_geocoding_candidates.csv",
+        "evidence_url": "https://sjvn.nic.in/en/empanelled--hospital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.11288,
+          31.95628
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0122",
+        "hospital_name": "SRI  HARIHAR HOSPITAL KULLU",
+        "district": "Kullu",
+        "address": "Hari Har Hospital, Dhalpur, Kullu, Himachal Pradesh 175101",
+        "review_status": "facility_identity_supported_coordinate_pending_field_verification",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://hppcb.nic.in/pdf/HCFs_Id_barcode.pdf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.41698,
+          31.43316
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0109",
+        "hospital_name": "Civil Hospital Anni",
+        "district": "Kullu",
+        "address": "Government Hospital, SH 11, near Police Station, Anni, Himachal Pradesh 172025",
+        "review_status": "official_facility_identity_candidate_location_pending_manual_map_check",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://ocmms.nic.in/OCMMS_NEW/industryLogin.action;jsessionid=95757D994D96ED4351C4BA93A9FF5023?district=Kullu&indUserId=HP06253259&state=Himachal+Pradesh&status=consent"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.34433,
+          31.63672
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0110",
+        "hospital_name": "Civil Hospital Banjaar",
+        "district": "Kullu",
+        "address": "Civil Hospital, Sainj-Ani-Banjar-Aut Road, near Sub-Post Office, Banjar, Kullu, Himachal Pradesh 175123",
+        "review_status": "official_facility_identity_candidate_location_pending_manual_map_check",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://mapcarta.com/N4586872621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.24279,
+          31.99637
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0113",
+        "hospital_name": "Community Health Center Jari",
+        "district": "Kullu",
+        "address": "Manikaran Road, opposite Kangra Central Co-operative Bank, Jari, Kullu, Himachal Pradesh 175105",
+        "review_status": "user_map_pin_confirmed_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://hpsbys.in/content/iuu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.11192,
+          31.95505
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0114",
+        "hospital_name": "Kullu Valley Hospital ( a unit of Banga Hospitals Pvt.Ltd )",
+        "district": "Kullu",
+        "address": "Shastri Nagar, near Puri Brothers Petrol Pump, Kullu, Himachal Pradesh 175101",
+        "review_status": "user_map_pin_confirmed_pending_field_verification",
+        "final_verification_status": "coordinate_pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_manual_review.csv",
+        "evidence_url": "https://www.sjvn.nic.in/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3785064,
+          32.1079012
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0051",
+        "hospital_name": "CH Nagrota Bagwan",
+        "district": "Kangra",
+        "address": "Nagrota Bagwan, Kangra, Himachal Pradesh, 176047, India",
+        "review_status": "pending_manual_verification",
+        "final_verification_status": "status_not_recorded",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5129967,
+          32.0824694
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0079",
+        "hospital_name": "Mela Mal Sood Rotary Eye Hospital",
+        "district": "Kangra",
+        "address": "Mela Mal Sood Rotary Eye Hospital, NH 154, Naranda, Maranda, Palampur, Kangra, Himachal Pradesh, 176102, India",
+        "review_status": "pending_manual_verification",
+        "final_verification_status": "status_not_recorded",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kangra_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.501575,
+          31.6956965
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0029",
+        "hospital_name": "AASTHA HOSPITAL",
+        "district": "Hamirpur",
+        "address": "Aastha Hospital & IVF Centre, Hamirpur, NH3, Hamirpur, Himachal Pradesh, 177001, India",
+        "review_status": "pending_manual_verification",
+        "final_verification_status": "status_not_recorded",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1885491,
+          32.2449849
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0115",
+        "hospital_name": "Lady Willingdon Hospital",
+        "district": "Kullu",
+        "address": "Lady Willingdon Hospital, Telephone Exchange Road, Model Town, Nasogi, Manali, Kullu, Himachal Pradesh, 175131, India",
+        "review_status": "pending_manual_verification",
+        "final_verification_status": "status_not_recorded",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.109808,
+          31.945129
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0116",
+        "hospital_name": "Laxmi Eye Centre Shastri Nagar",
+        "district": "Kullu",
+        "address": "Laxmi Eye Centre, Old Kulu Highway, Sarwari Bazaar, Shastri Nagar, Kullu, Himachal Pradesh, 175101, India",
+        "review_status": "pending_manual_verification",
+        "final_verification_status": "status_not_recorded",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "kullu_geocoding_candidates.csv",
+        "evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5272192,
+          31.6801289
+        ]
+      },
+      "properties": {
+        "hospital_id": "HP-HOSP-MASTER-0038",
+        "hospital_name": "DRRKGMC Medical College cum DH Hamirpur",
+        "district": "Hamirpur",
+        "address": "Dr. Radhakrishnan Government Medical College Hospital, Hamirpur Bypass, Anu, Hamirpur, Himachal Pradesh, 177001, India",
+        "review_status": "no_candidate",
+        "final_verification_status": "pending",
+        "rejected_candidate": false,
+        "coordinate_conflict": false,
+        "field_verified": false,
+        "source_files": "hamirpur_alternative_candidates.csv",
+        "evidence_url": ""
+      }
+    }
+  ]
+}

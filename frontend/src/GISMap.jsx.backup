@@ -1,0 +1,355 @@
+
+import { useEffect, useRef, useState } from "react";
+import {
+  MapContainer,
+  TileLayer,
+  ZoomControl,
+  GeoJSON,
+  useMap,
+} from "react-leaflet";
+
+import L from "leaflet";
+import {
+  MapPin,
+  Layers,
+  Info,
+  Navigation,
+  X,
+} from "lucide-react";
+
+import "leaflet/dist/leaflet.css";
+import "./GISMap.css";
+
+// Automatically fit the map to all district boundaries
+function FitDistricts({ data }) {
+  const map = useMap();
+
+  useEffect(() => {
+    if (!data?.features?.length) return;
+
+    const bounds = L.geoJSON(data).getBounds();
+
+    if (bounds.isValid()) {
+      map.fitBounds(bounds, {
+        padding: [25, 25],
+        maxZoom: 8,
+      });
+    }
+  }, [data, map]);
+
+  return null;
+}
+
+export default function GISMap() {
+  const [districtData, setDistrictData] = useState(null);
+  const [selectedDistrict, setSelectedDistrict] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  const geoJsonRef = useRef(null);
+
+  // Load district GeoJSON
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadDistricts() {
+      try {
+        setLoading(true);
+        setError("");
+
+        const response = await fetch("/data/hp_districts.geojson");
+
+        if (!response.ok) {
+          throw new Error(`HTTP Error: ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data.features)) {
+          throw new Error("Invalid district GeoJSON file.");
+        }
+
+        if (!cancelled) {
+          setDistrictData(data);
+          setLoading(false);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setError(err.message);
+          setLoading(false);
+        }
+      }
+    }
+
+    loadDistricts();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // District polygon appearance
+  const getDistrictStyle = (feature) => {
+    const name = feature.properties?.dtname;
+    const selected = selectedDistrict === name;
+
+    return {
+      color: selected ? "#f59e0b" : "#1769d2",
+      weight: selected ? 4 : 2,
+      opacity: 1,
+      fillColor: selected ? "#fbbf24" : "#3b82f6",
+      fillOpacity: selected ? 0.42 : 0.13,
+    };
+  };
+
+  // Update polygon styles without reloading the map
+  useEffect(() => {
+    if (geoJsonRef.current) {
+      geoJsonRef.current.setStyle(getDistrictStyle);
+    }
+  }, [selectedDistrict, districtData]);
+
+  // District hover and click interactions
+  const onEachDistrict = (feature, layer) => {
+    const name =
+      feature.properties?.dtname ||
+      feature.properties?.DISTRICT ||
+      "Unknown District";
+
+    // Names appear only when the user hovers over a district
+    layer.bindTooltip(name, {
+      sticky: true,
+      direction: "top",
+      className: "district-tooltip",
+    });
+
+    layer.on({
+      mouseover: (event) => {
+        event.target.setStyle({
+          weight: 4,
+          color: "#f59e0b",
+          fillOpacity: 0.35,
+        });
+
+        event.target.bringToFront();
+      },
+
+      mouseout: (event) => {
+        event.target.setStyle(getDistrictStyle(feature));
+      },
+
+      click: () => {
+        setSelectedDistrict(name);
+      },
+    });
+  };
+
+  const districtCount = districtData?.features?.length || 0;
+
+  return (
+    <div className="gis-page">
+
+      {/* Page heading */}
+      <div className="gis-heading">
+        <div>
+          <span className="gis-eyebrow">
+            GEOSPATIAL INTELLIGENCE
+          </span>
+
+          <h2>Live Map & GIS</h2>
+
+          <p>
+            Geographical overview of Himachal Pradesh emergency infrastructure.
+          </p>
+        </div>
+
+        <div className="gis-location">
+          <MapPin size={16} />
+          Himachal Pradesh, India
+        </div>
+      </div>
+
+      {/* Map statistics */}
+      <div className="gis-info-grid">
+
+        <div className="gis-info-card">
+          <MapPin />
+          <div>
+            <strong>{districtCount || "—"}</strong>
+            <span>Districts loaded</span>
+          </div>
+        </div>
+
+        <div className="gis-info-card">
+          <Navigation />
+          <div>
+            <strong>—</strong>
+            <span>Ambulance locations</span>
+          </div>
+        </div>
+
+        <div className="gis-info-card">
+          <Layers />
+          <div>
+            <strong>—</strong>
+            <span>Hospital locations</span>
+          </div>
+        </div>
+
+      </div>
+
+      {/* Map panel */}
+      <div className="map-panel">
+
+        <div className="map-panel-heading">
+          <div>
+            <h3>Himachal Pradesh — Geographic View</h3>
+            <p>
+              Interactive district boundaries and OpenStreetMap
+            </p>
+          </div>
+
+          <span className={`map-status ${error ? "status-error" : ""}`}>
+            <span />
+            {loading
+              ? "Loading districts..."
+              : error
+                ? "Data loading failed"
+                : `${districtCount} districts available`}
+          </span>
+        </div>
+
+        <div className="map-wrapper">
+
+          <MapContainer
+            center={[31.8, 77.2]}
+            zoom={7}
+            minZoom={5}
+            maxZoom={18}
+            scrollWheelZoom={true}
+            zoomControl={false}
+            className="hp-map"
+          >
+
+            <TileLayer
+              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+            />
+
+            <ZoomControl position="bottomright" />
+
+            {districtData && (
+              <>
+                <GeoJSON
+                  ref={geoJsonRef}
+                  data={districtData}
+                  style={getDistrictStyle}
+                  onEachFeature={onEachDistrict}
+                />
+
+                <FitDistricts data={districtData} />
+              </>
+            )}
+
+          </MapContainer>
+
+          {/* Map label */}
+          <div className="map-overlay-label">
+            <MapPin size={15} />
+            Himachal Pradesh
+          </div>
+
+          {/* Selected district panel */}
+          {selectedDistrict && (
+            <div className="district-popup">
+
+              <button
+                className="district-close"
+                onClick={() => setSelectedDistrict(null)}
+                aria-label="Close district information"
+              >
+                <X size={17} />
+              </button>
+
+              <span className="gis-eyebrow">
+                SELECTED DISTRICT
+              </span>
+
+              <h3>{selectedDistrict}</h3>
+
+              <p>Himachal Pradesh, India</p>
+
+              <div className="district-detail">
+                <span>Hospitals</span>
+                <strong>Pending data</strong>
+              </div>
+
+              <div className="district-detail">
+                <span>Ambulances</span>
+                <strong>Pending data</strong>
+              </div>
+
+              <small>
+                Verified hospital and ambulance data will be integrated
+                in a later phase.
+              </small>
+
+            </div>
+          )}
+
+          {loading && (
+            <div className="map-message">
+              Loading Himachal Pradesh districts...
+            </div>
+          )}
+
+          {error && (
+            <div className="map-message map-error">
+              {error}
+            </div>
+          )}
+
+        </div>
+
+        {/* Map legend */}
+        <div className="map-legend">
+
+          <span>
+            <i className="legend-blue" />
+            District boundaries
+          </span>
+
+          <span>
+            <i className="legend-red" />
+            Ambulances — pending data
+          </span>
+
+          <span>
+            <i className="legend-orange" />
+            Accident points — pending data
+          </span>
+
+        </div>
+
+      </div>
+
+      {/* Information note */}
+      <div className="gis-note">
+        <Info size={18} />
+
+        <div>
+          <strong>District geographic layer</strong>
+
+          <p>
+            {loading
+              ? "Loading district boundaries."
+              : error
+                ? "District data could not be loaded. Check the GeoJSON file."
+                : `${districtCount} district polygons loaded successfully. Hover over a district to view its name and click to select it. Hospital, ambulance and accident markers will be added after verified datasets are integrated.`}
+          </p>
+        </div>
+      </div>
+
+    </div>
+  );
+}
